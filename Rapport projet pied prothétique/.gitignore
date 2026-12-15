@@ -1,0 +1,9 @@
+# Fichiers de travail, non publiés sur le site
+*.odb
+*.odb_f
+*.cae
+*.stl
+*.lck
+*.rpy*
+outils/
+animations_ef/
